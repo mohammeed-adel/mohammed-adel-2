@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./gallery.css">
+    <title>Gallery</title>
+  </head>
+  <body>
+
+    <div id="navbar">
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about/about.html">About</a></li>
+          <li><a href="../menu/menu.html">menu</a></li>
+          <li><a href="../gallery/gallery.html">Gallery</a></li>
+          <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <main>
+      <section id="gallery">
+        <div class="container">
+          <h2>Our Food Gallery</h2>
+          <div class="img-gallery">
+            <img src="../img/images (33).jpeg" alt="gallery1" />
+            <img src="../img/images (34).jpeg" alt="gallery2" />
+            <img src="../img/images (35).jpeg" alt="gallery3" />
+            <img src="../img/images (36).jpeg" alt="gallery4" />
+            <img src="../img/images (37).jpeg" alt="gallery5" />
+            <img src="../img/images (38).jpeg" alt="gallery6" />
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
